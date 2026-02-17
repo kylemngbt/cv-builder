@@ -1,0 +1,151 @@
+/* ── CV Paper ── */
+.cv {
+  background: white;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 3rem 3.5rem;
+  box-shadow: var(--shadow-md);
+  font-family: var(--font-body);
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+/* ── Header ── */
+.cvHeader {
+  margin-bottom: 2.5rem;
+  padding-bottom: 2rem;
+  border-bottom: 2px solid var(--color-accent);
+}
+
+.cvName {
+  font-family: var(--font-display);
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  margin-bottom: 0.6rem;
+}
+
+.cvContact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1.25rem;
+  margin-bottom: 0.9rem;
+}
+
+.cvContactItem {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  position: relative;
+}
+
+.cvContactItem:not(:last-child)::after {
+  content: '·';
+  position: absolute;
+  right: -0.75rem;
+  color: var(--color-border);
+}
+
+.cvSummary {
+  font-size: 0.92rem;
+  color: var(--color-text-secondary);
+  line-height: 1.7;
+  max-width: 580px;
+  margin-top: 0.5rem;
+}
+
+/* ── Section ── */
+.cvSection {
+  margin-bottom: 2rem;
+}
+
+.cvSectionTitle {
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--color-accent);
+  margin-bottom: 0.5rem;
+}
+
+.cvSectionDivider {
+  height: 1px;
+  background: var(--color-border);
+  margin-bottom: 1.25rem;
+}
+
+/* ── Entry ── */
+.cvEntry {
+  margin-bottom: 1.4rem;
+}
+
+.cvEntry:last-child {
+  margin-bottom: 0;
+}
+
+.cvEntryHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.cvEntryMain {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.cvEntryTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  letter-spacing: -0.01em;
+}
+
+.cvEntrySubtitle {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  font-weight: 400;
+}
+
+.cvEntryDate {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+  padding-top: 0.15rem;
+  font-weight: 400;
+}
+
+.cvEntryBody {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  line-height: 1.65;
+  margin-top: 0.45rem;
+}
+
+/* ── Print styles ── */
+@media print {
+  .cv {
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 0;
+    max-width: 100%;
+  }
+
+  .cvName {
+    font-size: 2rem;
+  }
+
+  .cvSection {
+    page-break-inside: avoid;
+  }
+
+  .cvEntry {
+    page-break-inside: avoid;
+  }
+}
